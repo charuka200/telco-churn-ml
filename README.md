@@ -18,7 +18,7 @@ Binary classification to predict whether a telecom customer will churn, using th
 ## Results (held-out test set)
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|
-| KNN (tuned) | 0.723 | 0.487 | 0.829 | 0.613 | 0.827 |
+| KNN (tuned) | 0.722 | 0.487 | 0.829 | 0.613 | 0.827 |
 | Logistic Regression (tuned) | 0.736 | 0.502 | 0.783 | 0.612 | 0.842 |
 | **Random Forest (tuned)** | **0.762** | **0.536** | 0.762 | **0.629** | **0.845** |
 
